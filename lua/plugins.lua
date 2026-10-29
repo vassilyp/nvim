@@ -82,5 +82,6 @@ require("conform").setup({
         typescript = { "prettierd", "prettier", stop_after_first = true },
         go = { "gofmt" },
         c = { "clang-format" },
+        odin = { "odinfmt" },
     },
 })

@@ -13,7 +13,7 @@ vim.opt.softtabstop = 4 -- Disable soft tab stops
 vim.opt.shiftwidth = 0 -- Indent width (use tabstop value)
 vim.opt.expandtab = true -- Spaces instead of tabs
 vim.opt.smartindent = true -- Smart auto-indent
-vim.opt.textwidth = 80 -- Wrap lines past 80 characters
+vim.opt.textwidth = 100 -- Wrap lines past 100 characters
 
 -- Search settings
 vim.opt.ignorecase = true -- Case insensitive search

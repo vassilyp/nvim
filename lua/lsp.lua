@@ -7,4 +7,5 @@ vim.lsp.enable({
     "vtsls",
     "gopls",
     "lua_ls",
+    "ols",
 })
