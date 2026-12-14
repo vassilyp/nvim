@@ -1,10 +1,40 @@
+local html_boilerplate = [[
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title></title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+</head>
+
+<body>
+
+  <!-- Add your site or application content here -->
+  <p>Hello world! This is HTML5 Boilerplate.</p>
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
+]]
+
 local snippets = {
-    all = {},
+    all = {
+        ["<>"] = "<$1 $2>$0</$1>",
+    },
     lua = {
         hello = "Hello world!",
     },
     html = {
-        ["<>"] = "<$1 $2>$0</$1>",
+        ["html"] = html_boilerplate,
     },
 }
 
